@@ -40,11 +40,19 @@ AUEB dissertations are catalogued in the [Pyxida repository](https://pyxida.aueb
 ### Ionian University, BSc in Informatics
 
 - Tatsi, A. (2026). *UniBot: An Agent and RAG-Based Framework for Greek University Curriculum Guidance with Multi-Judge Evaluation*.
+- Klimentidis, A. (2026). *Cross-Sectional Return Prediction of Greek Equities with Machine Learning*.
+- Marzie, M.-M. (2026). *Developing a Mobile-Assisted Language Learning Application Utilizing Short-Form Video Reels and Hypercasual Games*.
 
 ### Athens University of Economics and Business, MSc in Marketing Analytics
 
 - Anagnostopoulos, V. (2026). *Πρόβλεψη και Ερμηνεία του Instagram Engagement Αλκοολούχων Brands μέσω Μηχανικής Μάθησης* (prediction and interpretation of the Instagram engagement of alcoholic-beverage brands with machine learning).
 - Karkasina, M. A. (2026). *Αξιολόγηση Απόδοσης Ψηφιακών Καναλιών: Από τα Ευρετικά Μοντέλα στη Στατιστική Παλινδρόμηση για την Κατανομή του Διαφημιστικού Προϋπολογισμού* (evaluating digital-channel performance for advertising-budget allocation).
+- Kiourtzidis, K. (2026). *Τεχνητή Νοημοσύνη και Σύγχρονο Μάρκετινγκ: Εμπειρικός Μετασχηματισμός Ρόλων και Δεξιοτήτων μέσω Αγγελιών Εργασίας* (artificial intelligence and modern marketing, an empirical study of changing roles and skills in job advertisements).
+
+### Athens University of Economics and Business, MSc in Digital Transformation
+
+- Bounti, A.-J. (2026). *A Structured Methodology for AI Business Process Automation in SMEs*.
+- Diakogiannaki, M. (2026). *How GenAI Will Support the Transition from Personalization to HyperPersonalization at Scale*.
 
 ### Athens University of Economics and Business, MSc, Department of Management Science and Technology
 
