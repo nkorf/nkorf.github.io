@@ -4,6 +4,9 @@ defaultContentLanguage: en
 hasCJKLanguage: false
 defaultContentLanguageInSubdir: false
 removePathAccents: true
+# Publications are dated {year}-01-01 from the BibTeX year; papers online in
+# December carry next year's volume, so future-dated pages must still render.
+buildFuture: true
 cascade:
 - target:
     path: /slides/**
