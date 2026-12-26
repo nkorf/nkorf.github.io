@@ -137,7 +137,7 @@ def cite_bib(entry: dict) -> str:
     return f"@{entry['ENTRYTYPE']}{{{entry['ID']},\n{body}\n}}\n"
 
 
-def publication_page(entry: dict, numbering: dict) -> tuple:
+def publication_page(entry: dict, numbering: dict, coauthors_with=None) -> tuple:
     category = entry.get("category", "journal")
     pub_type = PUB_TYPES.get(category, "article-journal")
     year = re.sub(r"\D", "", entry.get("year", "")) or "1900"
@@ -182,6 +182,13 @@ def publication_page(entry: dict, numbering: dict) -> tuple:
         "tags": tags,
         "featured": entry.get("cabs", "").strip() == "4",
     }
+    if category == "workingpaper":
+        # The list shows working papers as "Title (with ...)", no author line or year
+        front["working_paper"] = True
+        if coauthors_with:
+            others = coauthors_with(entry.get("author", ""))
+            if others:
+                front["with_coauthors"] = others
     if entry["ID"] in numbering:
         front.update(numbering[entry["ID"]])
     if entry.get("cabs"):
@@ -240,7 +247,7 @@ def main():
     (pubs / "_index.md").write_text(INDEX_PAGE, encoding="utf-8")
 
     for entry in entries:
-        page, bib = publication_page(entry, numbering)
+        page, bib = publication_page(entry, numbering, getattr(gen, "coauthors_with", None))
         folder = pubs / entry["ID"].lower()
         folder.mkdir()
         (folder / "index.md").write_text(page, encoding="utf-8")

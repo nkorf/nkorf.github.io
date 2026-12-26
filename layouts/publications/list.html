@@ -52,9 +52,14 @@
           <div class="nk-pub-body">
             <a class="nk-pub-title" href="{{ $item.RelPermalink }}">{{ $item.Title }}</a>
             <div class="nk-pub-meta">
+              {{ if $item.Params.working_paper }}
+              {{ with $item.Params.with_coauthors }}<span class="nk-pub-authors">(with {{ . }}).</span>{{ end }}
+              {{ with $pub.display_short }}{{- . | markdownify -}}.{{ end }}
+              {{ else }}
               <span class="nk-pub-authors">{{ partial "page_metadata_authors" $item }}</span>
               ({{- $year -}}).
               {{ with $pub.display_short }}{{- . | markdownify -}}.{{ end }}
+              {{ end }}
               {{ with $item.Params.cabs }}<span class="nk-cabs">CABS {{ . }}</span>{{ end }}
             </div>
             {{ if partial "functions/has_attachments" $item }}
